@@ -1,4 +1,13 @@
-# First automation offer: a practical starter kit
+# First Automation Offer — Practical Starter Kit
+
+**Free to use — start with [`offer-template.md`](offer-template.md) in this repository.**
+Tool page: https://matya1406-coder.github.io/free-tools/first-automation-offer-a-practical-start-6/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/first-automation-offer-a-practical-start-6/
+More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+
+> ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
+> مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
+
+---
 
 This is the complete text edition of a beginner portfolio and pitching kit. It contains a short guide, three worked fictional case studies, an editable service profile, five messages and three exercises with model answers. It is not an executable workflow or a PDF/DOCX/ZIP package.
 
