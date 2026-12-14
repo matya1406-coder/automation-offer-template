@@ -3,6 +3,7 @@
 **Free to use — start with [`offer-template.md`](offer-template.md) in this repository.**
 Tool page: https://matya1406-coder.github.io/free-tools/first-automation-offer-a-practical-start-6/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/first-automation-offer-a-practical-start-6/
 More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+Repository: https://github.com/matya1406-coder/automation-offer-template
 
 > ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
 > مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
